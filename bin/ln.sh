@@ -46,11 +46,6 @@ if [ `uname` = "Linux" ]; then
   ln -nfs "$HOME/dotfiles/.config/Antigravity IDE/User/keybindings.json" "$HOME/.config/Antigravity IDE/User/keybindings.json"
 fi
 
-# Alacritty
-mkdir -p $HOME/.config/alacritty/themes
-ln -nfs $HOME/dotfiles/.config/alacritty/alacritty.toml $HOME/.config/alacritty/alacritty.toml
-ln -nfs $HOME/dotfiles/.config/alacritty/themes/solarized_dark.toml $HOME/.config/alacritty/themes/solarized_dark.toml
-
 # Ghostty
 mkdir -p $HOME/.config/ghostty
 ln -nfs $HOME/dotfiles/.config/ghostty/config $HOME/.config/ghostty/config

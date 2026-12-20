@@ -40,10 +40,10 @@ if [ `uname` = "Linux" ]; then
   ln -nfs $HOME/dotfiles/vscode/settings.json $HOME/.config/Code/User/settings.json
   ln -nfs $HOME/dotfiles/vscode/keybindings.json $HOME/.config/Code/User/keybindings.json
 
-  # Antigravity
-  mkdir -p $HOME/.config/Antigravity/User
-  ln -nfs $HOME/dotfiles/antigravity/settings.json $HOME/.config/Antigravity/User/settings.json
-  ln -nfs $HOME/dotfiles/antigravity/keybindings.json $HOME/.config/Antigravity/User/keybindings.json
+  # Antigravity IDE
+  mkdir -p "$HOME/.config/Antigravity IDE/User"
+  ln -nfs "$HOME/dotfiles/.config/Antigravity IDE/User/settings.json" "$HOME/.config/Antigravity IDE/User/settings.json"
+  ln -nfs "$HOME/dotfiles/.config/Antigravity IDE/User/keybindings.json" "$HOME/.config/Antigravity IDE/User/keybindings.json"
 fi
 
 # Alacritty

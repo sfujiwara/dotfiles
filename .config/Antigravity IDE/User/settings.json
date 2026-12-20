@@ -41,7 +41,7 @@
     "*.pdf": "latex-workshop-pdf-hook"
   },
   "workbench.editor.tabSizing": "shrink",
-  "workbench.colorTheme": "Iceberg",
+  "workbench.colorTheme": "GitHub Dark",
 
   // Customize color theme
   "workbench.colorCustomizations": {

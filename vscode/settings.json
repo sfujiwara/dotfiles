@@ -29,7 +29,7 @@
   "files.insertFinalNewline": true,
   "files.trimFinalNewlines": true,
   "files.trimTrailingWhitespace": true,
-  "files.autoSave": "onFocusChange",
+  "files.autoSave": "afterDelay",
 
   // VSCode Window
   "window.zoomLevel": 1,

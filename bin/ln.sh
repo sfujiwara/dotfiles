@@ -46,6 +46,10 @@ if [ `uname` = "Linux" ]; then
   ln -nfs "$HOME/dotfiles/.config/Antigravity IDE/User/keybindings.json" "$HOME/.config/Antigravity IDE/User/keybindings.json"
 fi
 
+# Antigravity CLI
+mkdir -p $HOME/.gemini/antigravity-cli
+ln -nfs $HOME/dotfiles/.gemini/antigravity-cli/keybindings.json $HOME/.gemini/antigravity-cli/keybindings.json
+
 # Ghostty
 mkdir -p $HOME/.config/ghostty
 ln -nfs $HOME/dotfiles/.config/ghostty/config $HOME/.config/ghostty/config

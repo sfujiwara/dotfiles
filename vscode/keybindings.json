@@ -34,11 +34,11 @@
     "command": "deleteRight",
     "when": "editorTextFocus"
   },
-  {
-    "key": "ctrl+k",
-    "command": "deleteAllRight",
-    "when": "editorTextFocus"
-  },
+  // {
+  //   "key": "ctrl+k",
+  //   "command": "deleteAllRight",
+  //   "when": "editorTextFocus"
+  // },
   // {
   //     "key": "ctrl+s",
   //     "command": "editor.actions.findWithArgs"
@@ -72,8 +72,29 @@
     "command": "workbench.action.terminal.focus"
   },
   {
-    "key": "ctrl+shift+s",
+    "key": "ctrl+s",
     "command": "actions.find",
     "when": "editorFocus || editorIsOpen"
+  },
+  {
+    "key": "ctrl+s",
+    "command": "workbench.action.terminal.focusFind",
+    "when": "terminalFindFocused || terminalFocusInAny"
+  },
+  {
+    "key": "ctrl+e",
+    "command": "-workbench.action.quickOpen"
+  },
+  {
+    "key": "ctrl+p",
+    "command": "-workbench.action.quickOpen"
+  },
+  {
+    "key": "ctrl+shift+e",
+    "command": "workbench.action.quickOpen"
+  },
+  {
+    "key": "ctrl+f",
+    "command": "-workbench.action.terminal.focusFind"
   }
 ]

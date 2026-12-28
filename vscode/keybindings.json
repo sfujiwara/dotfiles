@@ -82,6 +82,10 @@
     "when": "terminalFindFocused || terminalFocusInAny"
   },
   {
+    "key": "ctrl+shift+s",
+    "command": "workbench.action.files.save"
+  },
+  {
     "key": "ctrl+e",
     "command": "-workbench.action.quickOpen"
   },

@@ -34,15 +34,11 @@
     "command": "deleteRight",
     "when": "editorTextFocus"
   },
-  // {
-  //   "key": "ctrl+k",
-  //   "command": "deleteAllRight",
-  //   "when": "editorTextFocus"
-  // },
-  // {
-  //     "key": "ctrl+s",
-  //     "command": "editor.actions.findWithArgs"
-  // },
+  {
+    "key": "ctrl+k",
+    "command": "deleteAllRight",
+    "when": "editorTextFocus"
+  },
   {
     "key": "ctrl+n",
     "command": "selectNextSuggestion",
